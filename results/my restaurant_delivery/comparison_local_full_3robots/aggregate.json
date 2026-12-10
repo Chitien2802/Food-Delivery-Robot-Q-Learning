@@ -1,0 +1,82 @@
+{
+  "full": {
+    "success_rate": {
+      "mean": 0.5866666666666666,
+      "std_across_training_seeds": 0.0011547005383792527
+    },
+    "dynamic_collision_rate": {
+      "mean": 0.41333333333333333,
+      "std_across_training_seeds": 0.0011547005383792527
+    },
+    "timeout_rate": {
+      "mean": 0.0,
+      "std_across_training_seeds": 0.0
+    },
+    "static_collisions": {
+      "mean": 0.0,
+      "std_across_training_seeds": 0.0
+    },
+    "mean_return": {
+      "mean": 30.866666666666664,
+      "std_across_training_seeds": 0.12932646029847422
+    },
+    "mean_success_steps": {
+      "mean": 26.0,
+      "std_across_training_seeds": 0.0
+    },
+    "unseen_state_fraction": {
+      "mean": 0.9956491561509281,
+      "std_across_training_seeds": 0.0006647591900934598
+    },
+    "q_states": {
+      "mean": 567622.0,
+      "std_across_training_seeds": 2216.7895705276133
+    }
+  },
+  "local": {
+    "success_rate": {
+      "mean": 0.7760000000000001,
+      "std_across_training_seeds": 0.03174901573277512
+    },
+    "dynamic_collision_rate": {
+      "mean": 0.20933333333333334,
+      "std_across_training_seeds": 0.010263202878893762
+    },
+    "timeout_rate": {
+      "mean": 0.014666666666666668,
+      "std_across_training_seeds": 0.02369247419188915
+    },
+    "static_collisions": {
+      "mean": 114.66666666666667,
+      "std_across_training_seeds": 38.630730427126714
+    },
+    "mean_return": {
+      "mean": 32.925333333333334,
+      "std_across_training_seeds": 16.640004006409775
+    },
+    "mean_success_steps": {
+      "mean": 38.86563463209402,
+      "std_across_training_seeds": 7.923584877565935
+    },
+    "unseen_state_fraction": {
+      "mean": 0.0006002942129976085,
+      "std_across_training_seeds": 0.00021523012163077274
+    },
+    "q_states": {
+      "mean": 2059.3333333333335,
+      "std_across_training_seeds": 12.662279942148386
+    }
+  },
+  "design": {
+    "training_seeds": [
+      42,
+      43,
+      44
+    ],
+    "robots": 3,
+    "episodes_per_training_seed": 20000,
+    "evaluation_episodes_per_model": 500,
+    "evaluation_seed_start": 1000042,
+    "note": "Evaluation scenarios are shared across models. Std is variation across training seeds, not an independent-episode confidence interval."
+  }
+}

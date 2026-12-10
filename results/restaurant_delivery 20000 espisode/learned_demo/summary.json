@@ -1,0 +1,22 @@
+{
+  "mode": "learned",
+  "algorithm": "Q-learning greedy policy",
+  "grid_size": [
+    16,
+    16
+  ],
+  "max_steps": 300,
+  "bfs_shortest_steps": 26,
+  "episodes_started": 1,
+  "transitions_recorded": 26,
+  "last_episode": {
+    "event": "delivered",
+    "is_success": true,
+    "steps": 26,
+    "episode_return": 75.0,
+    "static_collisions": 0,
+    "out_of_bounds": 0,
+    "has_food": false,
+    "end_reason": "success"
+  }
+}

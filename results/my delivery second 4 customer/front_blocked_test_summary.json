@@ -1,0 +1,22 @@
+{
+  "controlled_fixture": true,
+  "obstacle_motion": "all STAY, only for this regression",
+  "initial_front_cell": [
+    2,
+    1
+  ],
+  "first_action": "DOWN",
+  "first_admissible_actions": [
+    1
+  ],
+  "passed": true,
+  "event": "delivered",
+  "is_success": true,
+  "steps": 26,
+  "episode_return": 75.0,
+  "static_collisions": 0,
+  "out_of_bounds": 0,
+  "has_food": false,
+  "dynamic_collisions": 0,
+  "end_reason": "success"
+}

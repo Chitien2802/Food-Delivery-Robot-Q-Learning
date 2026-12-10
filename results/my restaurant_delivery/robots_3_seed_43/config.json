@@ -1,0 +1,23 @@
+{
+  "mode": "train",
+  "robots": 3,
+  "episodes": 20000,
+  "eval_episodes": 500,
+  "max_steps": 300,
+  "seed": 43,
+  "encoding": "full",
+  "eval_seed": 1000042,
+  "alpha": 0.2,
+  "gamma": 0.99,
+  "epsilon_decay": 0.9997,
+  "epsilon_min": 0.05,
+  "prior": "D:\\4 semester\\RL\\output\\my_first_training\\q_table.npz",
+  "model": null,
+  "output": "D:\\4 semester\\RL\\output\\my restaurant_delivery\\robots_3_seed_43",
+  "elapsed_training_seconds": 19.966718099996797,
+  "state_encoding": "full",
+  "q_states": 565242,
+  "initialization": "static transfer",
+  "evaluation_seed_start": 1000042,
+  "observation_limitation": null
+}

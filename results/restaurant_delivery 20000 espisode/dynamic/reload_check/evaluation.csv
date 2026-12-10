@@ -1,0 +1,6 @@
+episode,seed,unseen_state_steps,event,is_success,steps,episode_return,static_collisions,out_of_bounds,has_food,dynamic_collisions,end_reason
+1,1000042,0,delivered,True,26,75.0,0,0,False,0,success
+2,1000043,0,delivered,True,32,69.0,0,0,False,0,success
+3,1000044,0,delivered,True,37,55.0,1,0,False,0,success
+4,1000045,0,delivered,True,26,75.0,0,0,False,0,success
+5,1000046,0,delivered,True,26,75.0,0,0,False,0,success

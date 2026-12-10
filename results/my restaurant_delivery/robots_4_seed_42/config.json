@@ -1,0 +1,20 @@
+{
+  "mode": "train",
+  "robots": 4,
+  "episodes": 20000,
+  "eval_episodes": 500,
+  "max_steps": 300,
+  "seed": 42,
+  "alpha": 0.2,
+  "gamma": 0.99,
+  "epsilon_decay": 0.9997,
+  "epsilon_min": 0.05,
+  "prior": "D:\\4 semester\\RL\\output\\my_first_training\\q_table.npz",
+  "model": null,
+  "output": "D:\\4 semester\\RL\\output\\my restaurant_delivery\\robots_4_seed_42",
+  "elapsed_training_seconds": 19.824483500000497,
+  "state_encoding": "agent_xy + ordered full obstacle positions",
+  "q_states": 509929,
+  "initialization": "static transfer",
+  "evaluation_seed_start": 1000042
+}

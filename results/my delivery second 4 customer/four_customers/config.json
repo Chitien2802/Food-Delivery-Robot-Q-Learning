@@ -1,0 +1,54 @@
+{
+  "mode": "train",
+  "robots": 3,
+  "episodes": 20000,
+  "eval_episodes": 500,
+  "max_steps": 300,
+  "seed": 42,
+  "eval_seed": 1000042,
+  "demo_episodes": 20,
+  "fps": 6,
+  "pause_seconds": 1.5,
+  "headless": false,
+  "model": null,
+  "output": "D:\\4 semester\\RL\\output\\my delivery second\\four_customers",
+  "customer_positions": [
+    [
+      5,
+      3
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      13,
+      8
+    ]
+  ],
+  "state_encoding": "x_y_customer_mask8",
+  "q_initialization": "zeros for each destination; old single-goal table is not reused",
+  "alpha": 0.2,
+  "gamma": 0.99,
+  "epsilon_start": 1,
+  "epsilon_min": 0.05,
+  "epsilon_decay": 0.9997,
+  "training_attempts_per_customer": {
+    "C1": 5000,
+    "C2": 5000,
+    "C3": 5000,
+    "C4": 5000
+  },
+  "rewards": {
+    "delivery": 100,
+    "static_collision": -10,
+    "dynamic_collision": -20,
+    "out_of_bounds": -5,
+    "move": -1
+  },
+  "policy": "hybrid snapshot replanning + safety + goal-conditioned local Q-learning"
+}

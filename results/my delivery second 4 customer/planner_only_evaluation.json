@@ -1,0 +1,17 @@
+{
+  "policy": "planner_only",
+  "episodes": 500,
+  "robots": 3,
+  "epsilon": 0,
+  "success_rate": 0.984,
+  "dynamic_collision_rate": 0.016,
+  "timeout_rate": 0.0,
+  "mean_success_steps": 28.747967479674795,
+  "mean_return": 70.594,
+  "static_collisions": 0,
+  "out_of_bounds": 0,
+  "blocked_route_steps": 378,
+  "minimum_risk_steps": 39,
+  "static_bfs_lower_bound": 26,
+  "scope": "fixed map; random simultaneous obstacles; snapshot path optimality is not global dynamic optimality"
+}

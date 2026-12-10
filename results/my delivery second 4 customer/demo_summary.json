@@ -1,0 +1,18 @@
+{
+  "requested_episodes": 20,
+  "completed_episodes": 20,
+  "episodes_started": 20,
+  "finished_all": true,
+  "stop_reason": "completed",
+  "successes": 20,
+  "dynamic_collision_episodes": 0,
+  "timeout_episodes": 0,
+  "success_rate_completed": 1.0,
+  "mean_return_completed": 71.1,
+  "mean_success_steps": 29.9,
+  "epsilon": 0,
+  "model_updated": false,
+  "environment_seed_start": 42,
+  "actions_per_second": 6,
+  "partial_episode": null
+}

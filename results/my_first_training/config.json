@@ -1,0 +1,12 @@
+{
+  "episodes": 5000,
+  "max_steps": 300,
+  "alpha": 0.2,
+  "gamma": 0.99,
+  "epsilon_start": 1.0,
+  "epsilon_min": 0.05,
+  "epsilon_decay": 0.995,
+  "seed": 42,
+  "eval_episodes": 100,
+  "output": "D:\\4 semester\\RL\\output\\my_first_training"
+}

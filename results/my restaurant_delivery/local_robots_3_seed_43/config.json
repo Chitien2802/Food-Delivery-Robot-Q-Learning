@@ -1,0 +1,23 @@
+{
+  "mode": "train",
+  "robots": 3,
+  "episodes": 20000,
+  "eval_episodes": 500,
+  "max_steps": 300,
+  "seed": 43,
+  "encoding": "local",
+  "eval_seed": 1000042,
+  "alpha": 0.2,
+  "gamma": 0.99,
+  "epsilon_decay": 0.9997,
+  "epsilon_min": 0.05,
+  "prior": "D:\\4 semester\\RL\\output\\my_first_training\\q_table.npz",
+  "model": null,
+  "output": "D:\\4 semester\\RL\\output\\my restaurant_delivery\\local_robots_3_seed_43",
+  "elapsed_training_seconds": 30.628992600002675,
+  "state_encoding": "local",
+  "q_states": 2057,
+  "initialization": "static transfer",
+  "evaluation_seed_start": 1000042,
+  "observation_limitation": "local encoding aliases distinct full states; Markov property and exact tabular convergence are not guaranteed"
+}

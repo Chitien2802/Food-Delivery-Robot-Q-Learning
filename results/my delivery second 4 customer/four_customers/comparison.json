@@ -1,0 +1,28 @@
+[
+  {
+    "policy": "goal_conditioned_hybrid",
+    "episodes": 500,
+    "robots": 3,
+    "epsilon": 0,
+    "success_rate": 0.988,
+    "dynamic_collision_rate": 0.012,
+    "timeout_rate": 0.0,
+    "static_collisions": 0,
+    "mean_success_steps": 13.321862348178138,
+    "mean_return": 86.252,
+    "schedule": "random balanced blocks, no consecutive repeat; 20 trips = 5 attempts per table"
+  },
+  {
+    "policy": "planner_only",
+    "episodes": 500,
+    "robots": 3,
+    "epsilon": 0,
+    "success_rate": 0.99,
+    "dynamic_collision_rate": 0.01,
+    "timeout_rate": 0.0,
+    "static_collisions": 0,
+    "mean_success_steps": 13.44040404040404,
+    "mean_return": 86.392,
+    "schedule": "random balanced blocks, no consecutive repeat; 20 trips = 5 attempts per table"
+  }
+]

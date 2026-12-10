@@ -1,0 +1,5 @@
+customer_id,goal_x,goal_y,episodes,deliveries,success_rate,mean_success_steps,dynamic_collision_episodes,timeout_episodes,mean_return,static_shortest_steps
+1,5,3,125,122,0.976,7.377049180327869,3,0,90.704,6
+2,9,3,125,124,0.992,12.838709677419354,1,0,87.296,10
+3,5,8,125,125,1.0,12.152,0,0,88.848,11
+4,13,8,125,124,0.992,21.306451612903224,1,0,78.72,19

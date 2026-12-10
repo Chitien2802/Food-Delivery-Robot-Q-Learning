@@ -1,0 +1,21 @@
+{
+  "mode": "manual",
+  "algorithm": "manual",
+  "grid_size": [
+    16,
+    16
+  ],
+  "max_steps": 300,
+  "bfs_shortest_steps": 26,
+  "episodes_started": 1,
+  "transitions_recorded": 0,
+  "last_episode": {
+    "event": "food_loaded",
+    "is_success": false,
+    "steps": 0,
+    "episode_return": 0.0,
+    "static_collisions": 0,
+    "out_of_bounds": 0,
+    "has_food": true
+  }
+}

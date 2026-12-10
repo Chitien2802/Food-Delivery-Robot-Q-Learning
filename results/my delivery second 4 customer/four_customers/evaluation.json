@@ -1,0 +1,67 @@
+{
+  "policy": "goal_conditioned_hybrid",
+  "episodes": 500,
+  "robots": 3,
+  "epsilon": 0,
+  "success_rate": 0.988,
+  "dynamic_collision_rate": 0.012,
+  "timeout_rate": 0.0,
+  "static_collisions": 0,
+  "mean_success_steps": 13.321862348178138,
+  "mean_return": 86.252,
+  "per_customer": [
+    {
+      "customer_id": 1,
+      "goal_x": 5,
+      "goal_y": 3,
+      "episodes": 125,
+      "deliveries": 123,
+      "success_rate": 0.984,
+      "mean_success_steps": 7.333333333333333,
+      "dynamic_collision_episodes": 2,
+      "timeout_episodes": 0,
+      "mean_return": 91.688,
+      "static_shortest_steps": 6
+    },
+    {
+      "customer_id": 2,
+      "goal_x": 9,
+      "goal_y": 3,
+      "episodes": 125,
+      "deliveries": 124,
+      "success_rate": 0.992,
+      "mean_success_steps": 12.580645161290322,
+      "dynamic_collision_episodes": 1,
+      "timeout_episodes": 0,
+      "mean_return": 87.552,
+      "static_shortest_steps": 10
+    },
+    {
+      "customer_id": 3,
+      "goal_x": 5,
+      "goal_y": 8,
+      "episodes": 125,
+      "deliveries": 125,
+      "success_rate": 1.0,
+      "mean_success_steps": 12.344,
+      "dynamic_collision_episodes": 0,
+      "timeout_episodes": 0,
+      "mean_return": 88.656,
+      "static_shortest_steps": 11
+    },
+    {
+      "customer_id": 4,
+      "goal_x": 13,
+      "goal_y": 8,
+      "episodes": 125,
+      "deliveries": 122,
+      "success_rate": 0.976,
+      "mean_success_steps": 21.114754098360656,
+      "dynamic_collision_episodes": 3,
+      "timeout_episodes": 0,
+      "mean_return": 77.112,
+      "static_shortest_steps": 19
+    }
+  ],
+  "schedule": "random balanced blocks, no consecutive repeat; 20 trips = 5 attempts per table"
+}

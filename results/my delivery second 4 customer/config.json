@@ -1,0 +1,28 @@
+{
+  "mode": "train",
+  "robots": 3,
+  "episodes": 20000,
+  "eval_episodes": 500,
+  "max_steps": 300,
+  "seed": 42,
+  "eval_seed": 1000042,
+  "prior": "D:\\4 semester\\RL\\output\\my_first_training\\q_table.npz",
+  "model": null,
+  "output": "D:\\4 semester\\RL\\output\\my delivery second",
+  "controller": "snapshot_bfs_one_step_safety_v1",
+  "alpha": 0.2,
+  "gamma": 0.99,
+  "epsilon_start": 1.0,
+  "epsilon_min": 0.05,
+  "epsilon_decay": 0.9997,
+  "rewards": {
+    "delivered": 100,
+    "static_collision": -10,
+    "dynamic_collision": -20,
+    "out_of_bounds": -5,
+    "move": -1
+  },
+  "q_states": 1699,
+  "elapsed_seconds": 95.2982067999983,
+  "explanation": "BFS/safety determines admissible shortest directions; Q-learning ranks ties using actual rewards. Not pure Q-learning."
+}

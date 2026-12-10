@@ -1,0 +1,3 @@
+episode,state,action,next_state,reward,event,is_success,steps,episode_return,static_collisions,out_of_bounds,has_food,dynamic_collisions,end_reason
+1,"[1, 1, 2, 2, 2, 12]",1,"[1, 2, 2, 3, 2, 13]",-1,move,False,1,-1.0,0,0,True,0,
+1,"[1, 2, 2, 3, 2, 13]",1,"[1, 3, 1, 3, 2, 13]",-20,dynamic_collision,False,2,-21.0,0,0,True,1,dynamic_collision

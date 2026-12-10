@@ -1,0 +1,10 @@
+{
+  "n_robots": 3,
+  "baseline_success_rate": 0.588,
+  "trained_success_rate": 0.8,
+  "success_change_percentage_points": 21.200000000000006,
+  "baseline_mean_return": 31.016,
+  "trained_mean_return": 42.372,
+  "unseen_state_fraction": 0.0007958858822088895,
+  "note": "Paired environment seeds, one training seed. Training curves also reflect epsilon decay; improvement is not inferred from training curves alone."
+}

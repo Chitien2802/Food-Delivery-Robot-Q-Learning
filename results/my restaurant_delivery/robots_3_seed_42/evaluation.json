@@ -1,0 +1,14 @@
+{
+  "episodes": 500,
+  "n_robots": 3,
+  "epsilon": 0,
+  "success_rate": 0.586,
+  "dynamic_collision_rate": 0.414,
+  "timeout_rate": 0.0,
+  "mean_success_steps": 26.0,
+  "mean_return": 30.792,
+  "static_collisions": 0,
+  "unseen_state_fraction": 0.9954208885424786,
+  "static_bfs_lower_bound": 26,
+  "scope": "fixed map, randomized obstacle starts/moves; static BFS is only a lower bound, not a dynamic optimality guarantee"
+}

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Matplotlib cache written next to outputs
+matplotlib_cache/
+
+# Office lock files
+~$*
+
+# Full Q-table CSV dumps of the dynamic runs are 40-53 MB each (too large for GitHub);
+# the compact models (dynamic_q_table.npz) are kept and can be exported again.
+results/my restaurant_delivery/robots_*/q_table.csv
+results/restaurant_delivery 20000 espisode/dynamic/robots_*/q_table.csv
